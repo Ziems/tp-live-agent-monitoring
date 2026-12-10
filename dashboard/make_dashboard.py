@@ -815,7 +815,7 @@ tasks and replay those runs here, sped up, as if they all started together. As e
 [TracePress](https://github.com/Ziems/tracepress) reads its trace step by step: an LM judge watches
 for runs that look stuck or headed for failure, finished runs are scored and their failures
 diagnosed, and every result streams into Grafana over OpenTelemetry as it happens.
-[Docs]({DOCS}) · [This dashboard's code](https://github.com/Ziems/tracepress-live-eval)""",
+[Docs]({DOCS}) · [This dashboard's code](https://github.com/Ziems/tp-live-agent-monitoring)""",
     0,
     3,
 )

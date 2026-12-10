@@ -3595,7 +3595,7 @@
       },
       "options": {
         "mode": "markdown",
-        "content": "**Five coding agents on Terminal-Bench 4.1, monitored live.** We ran each model on a set of Harbor\ntasks and replay those runs here, sped up, as if they all started together. As each run unfolds,\n[TracePress](https://github.com/Ziems/tracepress) reads its trace step by step: an LM judge watches\nfor runs that look stuck or headed for failure, finished runs are scored and their failures\ndiagnosed, and every result streams into Grafana over OpenTelemetry as it happens.\n[Docs](https://docs.tracepress.ai) \u00b7 [This dashboard's code](https://github.com/Ziems/tracepress-live-eval)"
+        "content": "**Five coding agents on Terminal-Bench 4.1, monitored live.** We ran each model on a set of Harbor\ntasks and replay those runs here, sped up, as if they all started together. As each run unfolds,\n[TracePress](https://github.com/Ziems/tracepress) reads its trace step by step: an LM judge watches\nfor runs that look stuck or headed for failure, finished runs are scored and their failures\ndiagnosed, and every result streams into Grafana over OpenTelemetry as it happens.\n[Docs](https://docs.tracepress.ai) \u00b7 [This dashboard's code](https://github.com/Ziems/tp-live-agent-monitoring)"
       }
     }
   ]
