@@ -1,4 +1,4 @@
-"""Writes provisioning/dashboards/live-eval.json, the "TracePress: live eval" Grafana dashboard.
+"""Writes provisioning/dashboards/live-eval.json, the "Live Agent Monitoring" Grafana dashboard.
 
     uv run python make_dashboard.py [models.json]   # default: ../models.json
 
@@ -822,7 +822,7 @@ diagnosed, and every result streams into Grafana over OpenTelemetry as it happen
 
 dashboard = {
     "uid": "tracepress-live-eval",
-    "title": "TracePress: live eval",
+    "title": "Live Agent Monitoring",
     "tags": ["tracepress"],
     "timezone": "browser",
     "editable": True,

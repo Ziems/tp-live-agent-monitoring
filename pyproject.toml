@@ -1,7 +1,7 @@
 [project]
 name = "tracepress-live-eval"
 version = "0.1.0"
-description = "Monitor coding-agent evals live in Grafana with TracePress"
+description = "Live agent monitoring in a dashboard: coding-agent evals in Grafana with TracePress"
 readme = "README.md"
 license = "Apache-2.0"
 requires-python = ">=3.10"

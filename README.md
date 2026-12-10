@@ -1,4 +1,4 @@
-# Monitor agent evals live in Grafana
+# Live Agent Monitoring in a Dashboard
 
 **[Watch it live → dashboard-demo.tracepress.ai](https://dashboard-demo.tracepress.ai)**
 
