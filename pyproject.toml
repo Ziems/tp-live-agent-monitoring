@@ -1,0 +1,23 @@
+[project]
+name = "tracepress-live-eval"
+version = "0.1.0"
+description = "Monitor coding-agent evals live in Grafana with TracePress"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+dependencies = [
+    # Needs tp.ato and replay(start=), not yet in a release (Ziems/tracepress#91): pinned to that commit.
+    "tracepress @ git+https://github.com/Ziems/tracepress@d5cab1ad9f82f8cda961d205d71ac3e3526fcf39",
+]
+
+[dependency-groups]
+dev = ["ruff"]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint.isort]
+known-first-party = ["monitor", "replay", "extras"]

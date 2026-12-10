@@ -1,0 +1,19 @@
+name: check
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --frozen
+      - run: uv run ruff check . && uv run ruff format --check .
+      - name: The code imports against the pinned TracePress
+        run: uv run python -c "import monitor, extras, replay"
+      - name: The committed dashboard matches its generator
+        run: uv run python dashboard/make_dashboard.py && git diff --exit-code
+      - name: The recording plays
+        run: |
+          docker run -d -p 4318:4318 grafana/otel-lgtm:latest
+          for i in $(seq 60); do curl -s -o /dev/null localhost:4318/v1/logs -d '{}' -H 'Content-Type: application/json' && break; sleep 2; done
+          timeout 60 uv run python demo/play.py demo/race.pkl.gz --slower 0.01

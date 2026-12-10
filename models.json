@@ -1,0 +1,1022 @@
+{
+ "Copilot Fusion": {
+  "trials": [
+   {
+    "name": "nextjs-performance__6740c9f2",
+    "task": "nextjs-performance"
+   },
+   {
+    "name": "medical-claims-processing__7bff90f3",
+    "task": "medical-claims-processing"
+   },
+   {
+    "name": "medical-claims-processing__3e9b0f7c",
+    "task": "medical-claims-processing"
+   },
+   {
+    "name": "formal-crypto__52ab18f6",
+    "task": "formal-crypto"
+   },
+   {
+    "name": "jax-speedrun-gpu__6fbede73",
+    "task": "jax-speedrun-gpu"
+   },
+   {
+    "name": "atrx-vep-crispr__2cfa07e1",
+    "task": "atrx-vep-crispr"
+   },
+   {
+    "name": "formal-crypto__dc972b77",
+    "task": "formal-crypto"
+   },
+   {
+    "name": "jax-speedrun-gpu__3992a52b",
+    "task": "jax-speedrun-gpu"
+   },
+   {
+    "name": "ks-solver-cpp__0d24adbf",
+    "task": "ks-solver-cpp"
+   },
+   {
+    "name": "nextjs-performance__0f1c19e6",
+    "task": "nextjs-performance"
+   },
+   {
+    "name": "formal-crypto__df22d85b",
+    "task": "formal-crypto"
+   },
+   {
+    "name": "vllm-deepseek-streaming__221bef7a",
+    "task": "vllm-deepseek-streaming"
+   },
+   {
+    "name": "jax-speedrun-gpu__5f212249",
+    "task": "jax-speedrun-gpu"
+   },
+   {
+    "name": "jax-speedrun-gpu__7903fd1b",
+    "task": "jax-speedrun-gpu"
+   },
+   {
+    "name": "atrx-vep-crispr__46bc4ec5",
+    "task": "atrx-vep-crispr"
+   },
+   {
+    "name": "production-planning__eedaca4d",
+    "task": "production-planning"
+   },
+   {
+    "name": "live-database-cutover__49636123",
+    "task": "live-database-cutover"
+   },
+   {
+    "name": "medical-claims-processing__68fc0a91",
+    "task": "medical-claims-processing"
+   },
+   {
+    "name": "react-lead-form__8e97fc05",
+    "task": "react-lead-form"
+   },
+   {
+    "name": "vllm-deepseek-streaming__69e67315",
+    "task": "vllm-deepseek-streaming"
+   },
+   {
+    "name": "nextjs-performance__cce56f77",
+    "task": "nextjs-performance"
+   },
+   {
+    "name": "react-lead-form__9a0bd90c",
+    "task": "react-lead-form"
+   },
+   {
+    "name": "live-database-cutover__eed037bb",
+    "task": "live-database-cutover"
+   },
+   {
+    "name": "ks-solver-cpp__179e16f2",
+    "task": "ks-solver-cpp"
+   },
+   {
+    "name": "vllm-deepseek-streaming__78de37f7",
+    "task": "vllm-deepseek-streaming"
+   },
+   {
+    "name": "production-planning__27928312",
+    "task": "production-planning"
+   },
+   {
+    "name": "ks-solver-cpp__cf61c131",
+    "task": "ks-solver-cpp"
+   },
+   {
+    "name": "live-database-cutover__e502ee22",
+    "task": "live-database-cutover"
+   },
+   {
+    "name": "react-lead-form__357e43ef",
+    "task": "react-lead-form"
+   },
+   {
+    "name": "nextjs-performance__16c4c775",
+    "task": "nextjs-performance"
+   },
+   {
+    "name": "formal-crypto__07760a1c",
+    "task": "formal-crypto"
+   },
+   {
+    "name": "live-database-cutover__ce4fa70f",
+    "task": "live-database-cutover"
+   },
+   {
+    "name": "atrx-vep-crispr__4ae6846c",
+    "task": "atrx-vep-crispr"
+   },
+   {
+    "name": "react-lead-form__9006b532",
+    "task": "react-lead-form"
+   },
+   {
+    "name": "production-planning__49cdd96e",
+    "task": "production-planning"
+   },
+   {
+    "name": "ks-solver-cpp__425d768d",
+    "task": "ks-solver-cpp"
+   },
+   {
+    "name": "production-planning__451475bd",
+    "task": "production-planning"
+   },
+   {
+    "name": "ks-solver-cpp__3218c90f",
+    "task": "ks-solver-cpp"
+   },
+   {
+    "name": "medical-claims-processing__e75dd7d1",
+    "task": "medical-claims-processing"
+   },
+   {
+    "name": "nextjs-performance__36788d4b",
+    "task": "nextjs-performance"
+   },
+   {
+    "name": "formal-crypto__9bf09d5e",
+    "task": "formal-crypto"
+   },
+   {
+    "name": "atrx-vep-crispr__9052532b",
+    "task": "atrx-vep-crispr"
+   },
+   {
+    "name": "vllm-deepseek-streaming__35ca4a1d",
+    "task": "vllm-deepseek-streaming"
+   },
+   {
+    "name": "medical-claims-processing__f650e455",
+    "task": "medical-claims-processing"
+   },
+   {
+    "name": "live-database-cutover__3049e613",
+    "task": "live-database-cutover"
+   },
+   {
+    "name": "jax-speedrun-gpu__4f414498",
+    "task": "jax-speedrun-gpu"
+   },
+   {
+    "name": "vllm-deepseek-streaming__84fc581e",
+    "task": "vllm-deepseek-streaming"
+   },
+   {
+    "name": "atrx-vep-crispr__dca8a7f5",
+    "task": "atrx-vep-crispr"
+   },
+   {
+    "name": "production-planning__3887d052",
+    "task": "production-planning"
+   },
+   {
+    "name": "react-lead-form__16d0ae3b",
+    "task": "react-lead-form"
+   }
+  ]
+ },
+ "GPT-6.2 Astra": {
+  "trials": [
+   {
+    "name": "live-database-cutover__4d123e3a",
+    "task": "live-database-cutover"
+   },
+   {
+    "name": "nextjs-performance__5d6d41cd",
+    "task": "nextjs-performance"
+   },
+   {
+    "name": "live-database-cutover__9f796dd7",
+    "task": "live-database-cutover"
+   },
+   {
+    "name": "atrx-vep-crispr__9bb49137",
+    "task": "atrx-vep-crispr"
+   },
+   {
+    "name": "nextjs-performance__9d3b6d07",
+    "task": "nextjs-performance"
+   },
+   {
+    "name": "jax-speedrun-gpu__ee44b905",
+    "task": "jax-speedrun-gpu"
+   },
+   {
+    "name": "production-planning__c5cd83c3",
+    "task": "production-planning"
+   },
+   {
+    "name": "atrx-vep-crispr__a363454f",
+    "task": "atrx-vep-crispr"
+   },
+   {
+    "name": "live-database-cutover__8cc6a0eb",
+    "task": "live-database-cutover"
+   },
+   {
+    "name": "formal-crypto__3d4895ba",
+    "task": "formal-crypto"
+   },
+   {
+    "name": "formal-crypto__5e366195",
+    "task": "formal-crypto"
+   },
+   {
+    "name": "react-lead-form__c70d276d",
+    "task": "react-lead-form"
+   },
+   {
+    "name": "live-database-cutover__05e0adc8",
+    "task": "live-database-cutover"
+   },
+   {
+    "name": "formal-crypto__d11e1fe7",
+    "task": "formal-crypto"
+   },
+   {
+    "name": "vllm-deepseek-streaming__a3edf36e",
+    "task": "vllm-deepseek-streaming"
+   },
+   {
+    "name": "vllm-deepseek-streaming__8d9f8ea3",
+    "task": "vllm-deepseek-streaming"
+   },
+   {
+    "name": "medical-claims-processing__4195abb9",
+    "task": "medical-claims-processing"
+   },
+   {
+    "name": "jax-speedrun-gpu__4c8f0802",
+    "task": "jax-speedrun-gpu"
+   },
+   {
+    "name": "formal-crypto__64bc2f2a",
+    "task": "formal-crypto"
+   },
+   {
+    "name": "formal-crypto__82b55c9b",
+    "task": "formal-crypto"
+   },
+   {
+    "name": "production-planning__f29b7241",
+    "task": "production-planning"
+   },
+   {
+    "name": "react-lead-form__1958c796",
+    "task": "react-lead-form"
+   },
+   {
+    "name": "react-lead-form__fb6a11fe",
+    "task": "react-lead-form"
+   },
+   {
+    "name": "medical-claims-processing__d3f9ae6c",
+    "task": "medical-claims-processing"
+   },
+   {
+    "name": "production-planning__a4d733df",
+    "task": "production-planning"
+   },
+   {
+    "name": "medical-claims-processing__a0ce8d41",
+    "task": "medical-claims-processing"
+   },
+   {
+    "name": "ks-solver-cpp__f31bdc60",
+    "task": "ks-solver-cpp"
+   },
+   {
+    "name": "medical-claims-processing__1cf810c5",
+    "task": "medical-claims-processing"
+   },
+   {
+    "name": "jax-speedrun-gpu__fd695405",
+    "task": "jax-speedrun-gpu"
+   },
+   {
+    "name": "atrx-vep-crispr__0e7abefc",
+    "task": "atrx-vep-crispr"
+   },
+   {
+    "name": "jax-speedrun-gpu__b95c33c3",
+    "task": "jax-speedrun-gpu"
+   },
+   {
+    "name": "react-lead-form__ad7d536f",
+    "task": "react-lead-form"
+   },
+   {
+    "name": "atrx-vep-crispr__27548588",
+    "task": "atrx-vep-crispr"
+   },
+   {
+    "name": "vllm-deepseek-streaming__dda64492",
+    "task": "vllm-deepseek-streaming"
+   },
+   {
+    "name": "ks-solver-cpp__53041b3a",
+    "task": "ks-solver-cpp"
+   },
+   {
+    "name": "vllm-deepseek-streaming__98c06d2a",
+    "task": "vllm-deepseek-streaming"
+   },
+   {
+    "name": "medical-claims-processing__ce01af51",
+    "task": "medical-claims-processing"
+   },
+   {
+    "name": "production-planning__7911ce31",
+    "task": "production-planning"
+   },
+   {
+    "name": "live-database-cutover__ef7397fd",
+    "task": "live-database-cutover"
+   },
+   {
+    "name": "ks-solver-cpp__ef19e735",
+    "task": "ks-solver-cpp"
+   },
+   {
+    "name": "jax-speedrun-gpu__2cb9e1ad",
+    "task": "jax-speedrun-gpu"
+   },
+   {
+    "name": "atrx-vep-crispr__db0c9690",
+    "task": "atrx-vep-crispr"
+   },
+   {
+    "name": "nextjs-performance__2730a9d0",
+    "task": "nextjs-performance"
+   },
+   {
+    "name": "production-planning__a61b9c98",
+    "task": "production-planning"
+   },
+   {
+    "name": "nextjs-performance__ca0cf2bd",
+    "task": "nextjs-performance"
+   },
+   {
+    "name": "vllm-deepseek-streaming__4535443f",
+    "task": "vllm-deepseek-streaming"
+   },
+   {
+    "name": "ks-solver-cpp__f434b079",
+    "task": "ks-solver-cpp"
+   },
+   {
+    "name": "ks-solver-cpp__b0b99b46",
+    "task": "ks-solver-cpp"
+   },
+   {
+    "name": "react-lead-form__01f78ab6",
+    "task": "react-lead-form"
+   },
+   {
+    "name": "nextjs-performance__aae3a6da",
+    "task": "nextjs-performance"
+   }
+  ]
+ },
+ "Gemini 4 Carbon": {
+  "trials": [
+   {
+    "name": "formal-crypto__34a871fa",
+    "task": "formal-crypto"
+   },
+   {
+    "name": "formal-crypto__bc3fd732",
+    "task": "formal-crypto"
+   },
+   {
+    "name": "formal-crypto__efa54abd",
+    "task": "formal-crypto"
+   },
+   {
+    "name": "formal-crypto__c51605ec",
+    "task": "formal-crypto"
+   },
+   {
+    "name": "formal-crypto__dedfe6d3",
+    "task": "formal-crypto"
+   },
+   {
+    "name": "jax-speedrun-gpu__f3eef688",
+    "task": "jax-speedrun-gpu"
+   },
+   {
+    "name": "atrx-vep-crispr__30785e52",
+    "task": "atrx-vep-crispr"
+   },
+   {
+    "name": "production-planning__cb3707dd",
+    "task": "production-planning"
+   },
+   {
+    "name": "vllm-deepseek-streaming__2130c987",
+    "task": "vllm-deepseek-streaming"
+   },
+   {
+    "name": "ks-solver-cpp__f91bb873",
+    "task": "ks-solver-cpp"
+   },
+   {
+    "name": "live-database-cutover__2274b21a",
+    "task": "live-database-cutover"
+   },
+   {
+    "name": "production-planning__47fd4551",
+    "task": "production-planning"
+   },
+   {
+    "name": "ks-solver-cpp__fdcc4292",
+    "task": "ks-solver-cpp"
+   },
+   {
+    "name": "jax-speedrun-gpu__5db863fe",
+    "task": "jax-speedrun-gpu"
+   },
+   {
+    "name": "medical-claims-processing__d2bec1dc",
+    "task": "medical-claims-processing"
+   },
+   {
+    "name": "medical-claims-processing__316f8ef5",
+    "task": "medical-claims-processing"
+   },
+   {
+    "name": "nextjs-performance__c2c1ddf4",
+    "task": "nextjs-performance"
+   },
+   {
+    "name": "nextjs-performance__913b3b55",
+    "task": "nextjs-performance"
+   },
+   {
+    "name": "react-lead-form__ef978186",
+    "task": "react-lead-form"
+   },
+   {
+    "name": "medical-claims-processing__187134b1",
+    "task": "medical-claims-processing"
+   },
+   {
+    "name": "ks-solver-cpp__1e9c1e66",
+    "task": "ks-solver-cpp"
+   },
+   {
+    "name": "production-planning__3c7e4415",
+    "task": "production-planning"
+   },
+   {
+    "name": "production-planning__16d3da0b",
+    "task": "production-planning"
+   },
+   {
+    "name": "ks-solver-cpp__a3f8b801",
+    "task": "ks-solver-cpp"
+   },
+   {
+    "name": "atrx-vep-crispr__0133843f",
+    "task": "atrx-vep-crispr"
+   },
+   {
+    "name": "vllm-deepseek-streaming__1d00c0b1",
+    "task": "vllm-deepseek-streaming"
+   },
+   {
+    "name": "nextjs-performance__f89f0c59",
+    "task": "nextjs-performance"
+   },
+   {
+    "name": "react-lead-form__ab5997ec",
+    "task": "react-lead-form"
+   },
+   {
+    "name": "live-database-cutover__639dddd9",
+    "task": "live-database-cutover"
+   },
+   {
+    "name": "react-lead-form__75d2e23e",
+    "task": "react-lead-form"
+   },
+   {
+    "name": "jax-speedrun-gpu__2ea9430f",
+    "task": "jax-speedrun-gpu"
+   },
+   {
+    "name": "vllm-deepseek-streaming__219f4eca",
+    "task": "vllm-deepseek-streaming"
+   },
+   {
+    "name": "vllm-deepseek-streaming__602284fa",
+    "task": "vllm-deepseek-streaming"
+   },
+   {
+    "name": "react-lead-form__2495e762",
+    "task": "react-lead-form"
+   },
+   {
+    "name": "vllm-deepseek-streaming__182b2944",
+    "task": "vllm-deepseek-streaming"
+   },
+   {
+    "name": "react-lead-form__9d5dcede",
+    "task": "react-lead-form"
+   },
+   {
+    "name": "medical-claims-processing__023d7351",
+    "task": "medical-claims-processing"
+   },
+   {
+    "name": "medical-claims-processing__6e880369",
+    "task": "medical-claims-processing"
+   },
+   {
+    "name": "atrx-vep-crispr__f62f09b2",
+    "task": "atrx-vep-crispr"
+   },
+   {
+    "name": "jax-speedrun-gpu__598aea78",
+    "task": "jax-speedrun-gpu"
+   },
+   {
+    "name": "atrx-vep-crispr__24e17b32",
+    "task": "atrx-vep-crispr"
+   },
+   {
+    "name": "jax-speedrun-gpu__eb314b88",
+    "task": "jax-speedrun-gpu"
+   },
+   {
+    "name": "production-planning__9bf96293",
+    "task": "production-planning"
+   },
+   {
+    "name": "live-database-cutover__91ecaf32",
+    "task": "live-database-cutover"
+   },
+   {
+    "name": "nextjs-performance__4eeee8e6",
+    "task": "nextjs-performance"
+   },
+   {
+    "name": "nextjs-performance__abb18c5e",
+    "task": "nextjs-performance"
+   },
+   {
+    "name": "atrx-vep-crispr__a67e1c70",
+    "task": "atrx-vep-crispr"
+   },
+   {
+    "name": "live-database-cutover__1d912afc",
+    "task": "live-database-cutover"
+   },
+   {
+    "name": "live-database-cutover__afff3f04",
+    "task": "live-database-cutover"
+   },
+   {
+    "name": "ks-solver-cpp__ea96d4e3",
+    "task": "ks-solver-cpp"
+   }
+  ]
+ },
+ "Kimi K3.1 Pro": {
+  "trials": [
+   {
+    "name": "regrade__b8dbc231d32e45a7805313f5e949270d",
+    "task": "production-planning"
+   },
+   {
+    "name": "regrade__6b53c25424bd4214a61bfe02b327b800",
+    "task": "formal-crypto"
+   },
+   {
+    "name": "regrade__27465b80a07d42bea3ba894aef5ac9f7",
+    "task": "vllm-deepseek-streaming"
+   },
+   {
+    "name": "regrade__f313a601a4c14ecaa093e3c89bdb1f23",
+    "task": "react-lead-form"
+   },
+   {
+    "name": "regrade__2ec880bcf05344d5a320f5a887950a85",
+    "task": "jax-speedrun-gpu"
+   },
+   {
+    "name": "regrade__4f0689b11d1f4093ba61eeb6d877ab64",
+    "task": "vllm-deepseek-streaming"
+   },
+   {
+    "name": "regrade__259054b2a3fa4f8bad0b24fd5faa4e0b",
+    "task": "live-database-cutover"
+   },
+   {
+    "name": "regrade__1cc1e3ed3bf4470b84c321f2827c8d6e",
+    "task": "ks-solver-cpp"
+   },
+   {
+    "name": "regrade__2e09b17dfcb5411f8745cd399870a977",
+    "task": "ks-solver-cpp"
+   },
+   {
+    "name": "regrade__cc9be3a2418643dc84554230f38b06a5",
+    "task": "nextjs-performance"
+   },
+   {
+    "name": "regrade__42cb8949f1be495c9d2a5a7e2ca9e028",
+    "task": "formal-crypto"
+   },
+   {
+    "name": "regrade__d5871508260b4fc19645ab2dbc5cff99",
+    "task": "medical-claims-processing"
+   },
+   {
+    "name": "regrade__43f584ec2aa94d6ca23289beaf12a5ac",
+    "task": "production-planning"
+   },
+   {
+    "name": "regrade__813908d3532a438fa32b43bccac52e51",
+    "task": "ks-solver-cpp"
+   },
+   {
+    "name": "regrade__52939095742a419a98070ed495120e4f",
+    "task": "production-planning"
+   },
+   {
+    "name": "regrade__d2dfdf7f14544b8db05524320eaeb18f",
+    "task": "ks-solver-cpp"
+   },
+   {
+    "name": "regrade__1c130357e9fe4de881216e5669a4ee33",
+    "task": "production-planning"
+   },
+   {
+    "name": "regrade__80b9fb3d900144bea145b7f62cf16eca",
+    "task": "formal-crypto"
+   },
+   {
+    "name": "regrade__3f61dc11c89c4dfabf3037bb7bccd814",
+    "task": "atrx-vep-crispr"
+   },
+   {
+    "name": "regrade__fd4c42a9fe6a450ab21d5ececcbfbcd2",
+    "task": "nextjs-performance"
+   },
+   {
+    "name": "regrade__a2ba71051a3f4150b40a75621a9f2244",
+    "task": "jax-speedrun-gpu"
+   },
+   {
+    "name": "regrade__e525786d1b254d19aea33cdf6823245a",
+    "task": "medical-claims-processing"
+   },
+   {
+    "name": "regrade__20e7beb6e8954b0e80bd32d6ff080348",
+    "task": "formal-crypto"
+   },
+   {
+    "name": "regrade__b5bd28d5d5884611b1a0a32138cf4758",
+    "task": "nextjs-performance"
+   },
+   {
+    "name": "regrade__ccf1fdd82327438fab2ef156c046bdd0",
+    "task": "medical-claims-processing"
+   },
+   {
+    "name": "regrade__ac2869697113449e9b19fd680f4094c2",
+    "task": "jax-speedrun-gpu"
+   },
+   {
+    "name": "regrade__4e9c64129ab74ff89b95dd19ac724d63",
+    "task": "live-database-cutover"
+   },
+   {
+    "name": "regrade__67cd75701f994a82b3295cbfdee5d1e5",
+    "task": "atrx-vep-crispr"
+   },
+   {
+    "name": "regrade__e5dfc0aa639d4265b08ce65013f57c0d",
+    "task": "atrx-vep-crispr"
+   },
+   {
+    "name": "regrade__61a8c09be16442aba2686d9ce4fcd567",
+    "task": "jax-speedrun-gpu"
+   },
+   {
+    "name": "regrade__4ed1f8dc8e4c4484bc95254e817502c0",
+    "task": "react-lead-form"
+   },
+   {
+    "name": "regrade__95bdc7f92dc741f79b7fa3916c722093",
+    "task": "nextjs-performance"
+   },
+   {
+    "name": "regrade__bfca14e1c4a14aa6b1db1cf59212f7f9",
+    "task": "vllm-deepseek-streaming"
+   },
+   {
+    "name": "regrade__4bf0351e7973400997b3d77ef771ec5e",
+    "task": "medical-claims-processing"
+   },
+   {
+    "name": "regrade__f0c4385cb45343c4be00987f8a0a0eef",
+    "task": "atrx-vep-crispr"
+   },
+   {
+    "name": "regrade__f26afd7ca32243fea87d53e0bac06375",
+    "task": "react-lead-form"
+   },
+   {
+    "name": "regrade__1c50dfe672384c2880c10201a8c947e9",
+    "task": "atrx-vep-crispr"
+   },
+   {
+    "name": "regrade__8d9616d72afd4350b5ec7077c0abc0cf",
+    "task": "formal-crypto"
+   },
+   {
+    "name": "regrade__ba536ba4b1d5418b90f539ee7e14f56f",
+    "task": "live-database-cutover"
+   },
+   {
+    "name": "regrade__74faff061918465fb9d5ecd80cc56b59",
+    "task": "react-lead-form"
+   },
+   {
+    "name": "regrade__1365742fd94d4560b448d8a7c3e2016d",
+    "task": "vllm-deepseek-streaming"
+   },
+   {
+    "name": "regrade__24e8b7517edc4800a2a1e4987f953117",
+    "task": "live-database-cutover"
+   },
+   {
+    "name": "regrade__ddd6d00a5d824bd784d30387886e754b",
+    "task": "nextjs-performance"
+   },
+   {
+    "name": "regrade__57a7777648304ab08f401abbc2e8a265",
+    "task": "live-database-cutover"
+   },
+   {
+    "name": "regrade__1ced7522f83540a0b16ec5873bcc480e",
+    "task": "jax-speedrun-gpu"
+   },
+   {
+    "name": "regrade__5b9fb84014c94892bcc5ac8490850cec",
+    "task": "vllm-deepseek-streaming"
+   },
+   {
+    "name": "regrade__b8cd1dea885f42ed96b9f2efdbb528e5",
+    "task": "production-planning"
+   },
+   {
+    "name": "regrade__8a5850686714479695c974b127c4dd44",
+    "task": "medical-claims-processing"
+   },
+   {
+    "name": "regrade__734d8706bdb1400ca61bb9aca48ab30a",
+    "task": "react-lead-form"
+   },
+   {
+    "name": "regrade__a5b4d76dfbb441ee8411649f1eea0da2",
+    "task": "ks-solver-cpp"
+   }
+  ]
+ },
+ "Opus 5.5": {
+  "trials": [
+   {
+    "name": "live-database-cutover__q2djadK",
+    "task": "live-database-cutover"
+   },
+   {
+    "name": "ks-solver-cpp__UQunerS",
+    "task": "ks-solver-cpp"
+   },
+   {
+    "name": "jax-speedrun-gpu__Sqb8AUz",
+    "task": "jax-speedrun-gpu"
+   },
+   {
+    "name": "production-planning__fyPaWhG",
+    "task": "production-planning"
+   },
+   {
+    "name": "atrx-vep-crispr__esf8Evz",
+    "task": "atrx-vep-crispr"
+   },
+   {
+    "name": "jax-speedrun-gpu__CKsEuB6",
+    "task": "jax-speedrun-gpu"
+   },
+   {
+    "name": "atrx-vep-crispr__fNVtNF3",
+    "task": "atrx-vep-crispr"
+   },
+   {
+    "name": "live-database-cutover__5SEL9vu",
+    "task": "live-database-cutover"
+   },
+   {
+    "name": "ks-solver-cpp__hUqfBfu",
+    "task": "ks-solver-cpp"
+   },
+   {
+    "name": "jax-speedrun-gpu__CmgHxdA",
+    "task": "jax-speedrun-gpu"
+   },
+   {
+    "name": "production-planning__XjZBrKg",
+    "task": "production-planning"
+   },
+   {
+    "name": "medical-claims-processing__yAmKFJn",
+    "task": "medical-claims-processing"
+   },
+   {
+    "name": "medical-claims-processing__6osSBsy",
+    "task": "medical-claims-processing"
+   },
+   {
+    "name": "react-lead-form__JF8rATd",
+    "task": "react-lead-form"
+   },
+   {
+    "name": "formal-crypto__mskgBiE",
+    "task": "formal-crypto"
+   },
+   {
+    "name": "live-database-cutover__cBYjmpZ",
+    "task": "live-database-cutover"
+   },
+   {
+    "name": "formal-crypto__72yf75s",
+    "task": "formal-crypto"
+   },
+   {
+    "name": "atrx-vep-crispr__BLBMwsJ",
+    "task": "atrx-vep-crispr"
+   },
+   {
+    "name": "nextjs-performance__tNurr33",
+    "task": "nextjs-performance"
+   },
+   {
+    "name": "production-planning__s9nz8XH",
+    "task": "production-planning"
+   },
+   {
+    "name": "react-lead-form__qTkhc7v",
+    "task": "react-lead-form"
+   },
+   {
+    "name": "jax-speedrun-gpu__mAfURrf",
+    "task": "jax-speedrun-gpu"
+   },
+   {
+    "name": "live-database-cutover__e48Js3U",
+    "task": "live-database-cutover"
+   },
+   {
+    "name": "nextjs-performance__LjKGPW5",
+    "task": "nextjs-performance"
+   },
+   {
+    "name": "production-planning__tKLcCtf",
+    "task": "production-planning"
+   },
+   {
+    "name": "live-database-cutover__VGCUr8X",
+    "task": "live-database-cutover"
+   },
+   {
+    "name": "formal-crypto__ezgkSdK",
+    "task": "formal-crypto"
+   },
+   {
+    "name": "vllm-deepseek-streaming__V9qT8GE",
+    "task": "vllm-deepseek-streaming"
+   },
+   {
+    "name": "nextjs-performance__oNZ7doE",
+    "task": "nextjs-performance"
+   },
+   {
+    "name": "formal-crypto__Sur3z4B",
+    "task": "formal-crypto"
+   },
+   {
+    "name": "react-lead-form__r7u3qzJ",
+    "task": "react-lead-form"
+   },
+   {
+    "name": "nextjs-performance__xMUyvro",
+    "task": "nextjs-performance"
+   },
+   {
+    "name": "medical-claims-processing__iFFu9Qc",
+    "task": "medical-claims-processing"
+   },
+   {
+    "name": "medical-claims-processing__qcw6kYd",
+    "task": "medical-claims-processing"
+   },
+   {
+    "name": "vllm-deepseek-streaming__uf7Kv4W",
+    "task": "vllm-deepseek-streaming"
+   },
+   {
+    "name": "atrx-vep-crispr__TZzMtDq",
+    "task": "atrx-vep-crispr"
+   },
+   {
+    "name": "ks-solver-cpp__Q4gPcko",
+    "task": "ks-solver-cpp"
+   },
+   {
+    "name": "react-lead-form__cFW3b2e",
+    "task": "react-lead-form"
+   },
+   {
+    "name": "react-lead-form__xfscbEy",
+    "task": "react-lead-form"
+   },
+   {
+    "name": "ks-solver-cpp__T4d9tw8",
+    "task": "ks-solver-cpp"
+   },
+   {
+    "name": "jax-speedrun-gpu__VQXk8qA",
+    "task": "jax-speedrun-gpu"
+   },
+   {
+    "name": "ks-solver-cpp__wNMbH95",
+    "task": "ks-solver-cpp"
+   },
+   {
+    "name": "medical-claims-processing__5JKhsDw",
+    "task": "medical-claims-processing"
+   },
+   {
+    "name": "nextjs-performance__vwftSfw",
+    "task": "nextjs-performance"
+   },
+   {
+    "name": "vllm-deepseek-streaming__q897UoZ",
+    "task": "vllm-deepseek-streaming"
+   },
+   {
+    "name": "atrx-vep-crispr__fmwAZpA",
+    "task": "atrx-vep-crispr"
+   },
+   {
+    "name": "vllm-deepseek-streaming__E6UKPde",
+    "task": "vllm-deepseek-streaming"
+   },
+   {
+    "name": "formal-crypto__4qyF5AF",
+    "task": "formal-crypto"
+   },
+   {
+    "name": "production-planning__4zAMJ2C",
+    "task": "production-planning"
+   },
+   {
+    "name": "vllm-deepseek-streaming__SgPoxbX",
+    "task": "vllm-deepseek-streaming"
+   }
+  ]
+ }
+}
